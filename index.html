@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <!-- Auth Screen -->
+        <div id="auth-screen">
+            <h1>Quiz App</h1>
+            
+            <!-- Login Form -->
+            <div id="login-form">
+                <h2>Login</h2>
+                <div id="login-error" class="hidden" style="color: red; margin-bottom: 10px;"></div>
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button id="login-btn">Login</button>
+                <div class="switch-form">
+                    Don't have an account? <a id="show-register">Register</a>
+                </div>
+            </div>
+            
+            <!-- Register Form -->
+            <div id="register-form" class="hidden">
+                <h2>Register</h2>
+                <div id="register-error" class="hidden" style="color: red; margin-bottom: 10px;"></div>
+                <div class="form-group">
+                    <label for="register-name">Name</label>
+                    <input type="text" id="register-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-confirm-password">Confirm Password</label>
+                    <input type="password" id="register-confirm-password" required>
+                </div>
+                <button id="register-btn">Register</button>
+                <div class="switch-form">
+                    Already have an account? <a id="show-login">Login</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hidden">
+            <h1>Quiz</h1>
+            <div class="timer">Time left: <span id="time">30:00</span></div>
+            <div class="question">
+                <div id="question-number">Question 1 of 30</div>
+                <div id="question-text"></div>
+                <div id="options" class="options"></div>
+            </div>
+            <div class="navigation">
+                <button id="prev-btn">Previous</button>
+                <button id="next-btn">Next</button>
+            </div>
+            <button id="submit-btn" class="hidden">Submit Quiz</button>
+        </div>
+        
+        <!-- Results Screen -->
+        <div id="results-screen" class="hidden">
+            <h1>Results</h1>
+            <div class="results">
+                <div class="score">Your score: <span id="score"></span></div>
+                <div>Correct answers: <span id="correct"></span></div>
+                <div>Percentage: <span id="percentage"></span>%</div>
+                <button id="view-history-btn">View History</button>
+                <button id="retake-btn">Retake Quiz</button>
+            </div>
+        </div>
+        
+        <!-- History Screen -->
+        <div id="history-screen" class="hidden">
+            <h1>Your Quiz History</h1>
+            <div id="history-list"></div>
+            <button id="back-btn">Back to Results</button>
+        </div>
+    </div>
+
+   
+</body>
+<script src="./script.js"></script>
+</html>
